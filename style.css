@@ -1416,4 +1416,103 @@ body::after {
         width: 15px;
         height: 10px;
     }
+    
+    .love-coupons-section {
+        bottom: 200px;
+        right: 15px;
+    }
+    
+    .coupon-generator-btn {
+        font-size: 1rem;
+        padding: 12px 24px;
+    }
+    
+    .heartbeat-monitor {
+        width: 90%;
+        left: 5%;
+    }
+    
+    .bpm-display {
+        font-size: 1.5rem;
+    }
+    
+    .bpm-label {
+        font-size: 0.75rem;
+    }
+}
+
+/* Additional Mobile Optimizations for Android */
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .container {
+        padding: 15px;
+        margin: 20px 10px;
+    }
+    
+    .message-box {
+        padding: 25px;
+        margin: 15px 0;
+    }
+    
+    .inner-box {
+        padding: 20px;
+    }
+    
+    .final-message {
+        font-size: 1.3rem;
+        padding: 20px;
+    }
+    
+    .love-meter {
+        height: 25px;
+    }
+    
+    /* Touch-friendly buttons */
+    .accept-button,
+    .virtual-hug-btn,
+    .coupon-generator-btn,
+    .music-toggle {
+        min-height: 44px;
+        min-width: 44px;
+        touch-action: manipulation;
+    }
+    
+    /* Prevent text selection on mobile */
+    .accept-button,
+    .virtual-hug-btn,
+    .coupon-generator-btn {
+        -webkit-user-select: none;
+        user-select: none;
+    }
+    
+    /* Optimize animations for mobile performance */
+    .floating-heart,
+    .confetti-piece {
+        will-change: transform, opacity;
+    }
+}
+
+/* Small phones optimization */
+@media (max-width: 480px) {
+    .music-acknowledgment {
+        font-size: 0.75rem;
+        padding: 4px 8px;
+    }
+    
+    .coupon-card {
+        width: 95%;
+        padding: 20px;
+    }
+    
+    .coupon-text {
+        font-size: 1.1rem;
+    }
+    
+    .coupon-actions button {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
 }
