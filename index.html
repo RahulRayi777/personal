@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A special message for Swarna">
+    <title>For Swarna 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Music Player -->
+    <div class="music-player-section">
+        <button class="music-toggle" id="musicToggle" title="Play romantic music">
+            🎵
+        </button>
+        <div class="music-acknowledgment">Play this, my heartbeat 💓</div>
+        <div class="music-info" id="musicInfo">Romantic Music</div>
+    </div>
+    
+    <!-- Audio Element - Replace with your romantic song -->
+    <audio id="backgroundMusic" loop>
+        <source src="Hum Tere Bin Ab Reh Nahi Sakte Instrumental.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Cursor Sparkles -->
+    <div class="cursor-sparkles" id="cursorSparkles"></div>
+    
+    <div class="container">
+        <!-- Title Section -->
+        <h1 class="main-title">Swarna 💖</h1>
+        <p class="subtitle">Please read this slowly…</p>
+        
+        <!-- Days Counter -->
+        <div class="days-counter" id="daysCounter">
+            <div class="counter-label">Special moments together</div>
+            <div class="counter-value" id="counterValue">✨</div>
+        </div>
+        
+        <!-- Beating Heart -->
+        <div class="beating-heart">❤️</div>
+        
+        <!-- Outer Message Box -->
+        <div class="outer-box">
+            <div class="typing-text" id="typingText"></div>
+            
+            <!-- Tap Instruction (hidden initially) -->
+            <div class="tap-instruction" id="tapInstruction">
+                (Tap here once 🤍)
+            </div>
+            
+            <!-- Inner Message Box (hidden initially) -->
+            <div class="inner-box" id="innerBox">
+                <p class="inner-text">
+                    Even when you're angry,<br>
+                    remember one thing Swarna…<br>
+                    I chose you.<br>
+                    And I still choose you, At Every Moment in My life. ❤️
+                </p>
+                
+                <p class="inner-text telugu-text">
+                    Nuvvante naaku chaala istam Bangaram,<br>
+                    Nuvvu untey chaaley. 💕
+                </p>
+                
+                <div class="promise-text">
+                    I promise to listen before I react,<br>
+                    and protect your feelings like they matter —<br>
+                    because they do.
+                </div>
+            </div>
+        </div>
+        
+        <!-- Final Message (hidden initially) -->
+        <div class="final-message" id="finalMessage">
+            I Love You, Sweety ❤️
+        </div>
+        
+        <!-- Accept Apology Button -->
+        <div class="acceptance-section" id="acceptanceSection">
+            <p class="acceptance-prompt">Will you forgive me? 🥺</p>
+            <p class="acceptance-instruction">If yes, please click on this 👇</p>
+            <button class="accept-button" id="acceptButton">
+                <span class="button-text">I Forgive You ❤️</span>
+                <span class="button-sparkle">✨</span>
+            </button>
+        </div>
+        
+        <!-- Acceptance Confirmation (hidden initially) -->
+        <div class="acceptance-message" id="acceptanceMessage">
+            <div class="celebration-text">
+                🎉 Thank You, My Love! 🎉
+            </div>
+            <p class="gratitude-text">
+                You've made me the happiest person! 💕<br>
+                I promise to cherish you forever and never hurt you again.<br>
+                You're my everything, Swarna. ❤️
+            </p>
+            
+            <!-- Love Meter -->
+            <div class="love-meter-container">
+                <div class="love-meter-label">My Love For You 💖</div>
+                <div class="love-meter-bar">
+                    <div class="love-meter-fill" id="loveMeterFill"></div>
+                    <div class="love-meter-text">∞%</div>
+                </div>
+            </div>
+            
+            <div class="forever-promise">
+                Forever Yours ∞
+            </div>
+            
+            <!-- Special Actions -->
+            <div class="special-actions">
+                <button class="action-button" id="captureButton">
+                    📸 Capture This Moment
+                </button>
+                <button class="action-button" id="surpriseButton">
+                    🎁 One More Surprise
+                </button>
+            </div>
+        </div>
+        
+        <!-- Secret Surprise Message -->
+        <div class="surprise-message" id="surpriseMessage">
+            <div class="surprise-content">
+                <h2 class="surprise-title">You Know What? 💫</h2>
+                <p class="surprise-text">
+                    Every single day with you is a blessing.<br>
+                    Your smile brightens my darkest days.<br>
+                    Your laugh is my favorite sound.<br>
+                    Your happiness is my mission.<br>
+                    <br>
+                    I'm so lucky to have you in my life. ❤️<br>
+                    <br>
+                    No matter what happens,<br>
+                    I'll always choose you. 💕
+                </p>
+                <div class="surprise-hearts">💖 💗 💓 💕 💝</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Floating Hearts Container -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+    
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+    
+    <!-- Love Coupons Generator -->
+    <div class="love-coupons-section">
+        <button class="coupon-generator-btn" id="couponGeneratorBtn">
+            🎟️ Generate Love Coupon
+        </button>
+        <div class="coupon-card" id="couponCard">
+            <div class="coupon-header">Love Coupon 💖</div>
+            <div class="coupon-content" id="couponContent"></div>
+            <div class="coupon-footer">Valid Forever ♥️ Redeemable Anytime</div>
+            <button class="coupon-close-btn" id="couponCloseBtn">✕</button>
+        </div>
+    </div>
+    
+    <!-- Virtual Hug Button -->
+    <div class="virtual-hug-section">
+        <button class="virtual-hug-btn" id="virtualHugBtn">
+            🤗 Send Virtual Hug
+        </button>
+    </div>
+    
+    <!-- Hug Overlay -->
+    <div class="hug-overlay" id="hugOverlay">
+        <div class="hug-animation">
+            <div class="hug-text">Sending you a warm hug... 🤗</div>
+            <div class="hug-hearts">💕 💖 💕</div>
+        </div>
+    </div>
+    
+    <!-- Animated Rose -->
+    <div class="rose-container" id="roseContainer">
+        <div class="rose" id="animatedRose">
+            <div class="rose-petals">
+                <div class="petal petal-1"></div>
+                <div class="petal petal-2"></div>
+                <div class="petal petal-3"></div>
+                <div class="petal petal-4"></div>
+                <div class="petal petal-5"></div>
+                <div class="petal petal-6"></div>
+                <div class="petal petal-7"></div>
+                <div class="petal petal-8"></div>
+            </div>
+            <div class="rose-center"></div>
+        </div>
+        <div class="rose-stem"></div>
+        <div class="rose-leaf rose-leaf-left"></div>
+        <div class="rose-leaf rose-leaf-right"></div>
+        <div class="rose-message">A rose for you 🌹</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

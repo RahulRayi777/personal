@@ -1,0 +1,63 @@
+🎵 HOW TO ADD ROMANTIC MUSIC TO YOUR WEBSITE 🎵
+
+STEP 1: Download a romantic song
+=========================================
+Here are some free romantic music options:
+
+Option A - YouTube to MP3 Converter:
+1. Go to a YouTube to MP3 converter website (like: y2mate.com, ytmp3.cc)
+2. Search YouTube for romantic songs like:
+   - "Romantic Piano Music"
+   - "Soft Love Background Music"
+   - "Romantic Instrumental Music"
+3. Copy the YouTube URL
+4. Convert to MP3 and download
+
+Option B - Free Music Sites (Royalty-Free):
+1. Visit: bensound.com or incompetech.com
+2. Download romantic tracks like:
+   - "A Day To Remember" by Bensound
+   - "Romantic" by Bensound
+   - "The Curtain Rises" by Kevin MacLeod
+
+Option C - Use Your Own Song:
+- Any romantic MP3 file from your collection
+
+
+STEP 2: Rename and place the file
+=========================================
+1. Rename your downloaded music file to: romantic-music.mp3
+2. Place it in this folder: d:\swarna\personal\
+3. The file should be next to index.html, style.css, and script.js
+
+
+STEP 3: Test it
+=========================================
+1. Open index.html in your browser
+2. Click the 🎵 music button (top-left)
+3. Music should start playing!
+
+
+TROUBLESHOOTING:
+=========================================
+- If music doesn't play, make sure the filename is exactly: romantic-music.mp3
+- Check that the file is in the correct folder
+- Try refreshing the browser (F5)
+- Make sure your browser allows audio autoplay
+
+
+ALTERNATIVE: Use a different filename
+=========================================
+If you want to use a different filename:
+1. Open index.html
+2. Find line with: <source src="romantic-music.mp3" type="audio/mpeg">
+3. Replace "romantic-music.mp3" with your filename
+4. Save and refresh browser
+
+
+Recommended Romantic Songs (Search on YouTube):
+- "Perfect" by Ed Sheeran (Instrumental)
+- "Can't Help Falling in Love" (Instrumental)
+- "All of Me" by John Legend (Instrumental)
+- "Thinking Out Loud" (Instrumental)
+- Any soft piano or acoustic guitar romantic music
